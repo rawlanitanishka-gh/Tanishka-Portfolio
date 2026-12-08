@@ -379,3 +379,11 @@ button.browser .tabs{display:flex}
   .track{font-size:10px}
   .foot{justify-content:center;text-align:center}
 }
+
+/* stat cards: tidy rings and numerals */
+.stat{padding:30px 30px 32px}
+.stat b{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;padding-right:76px}
+.stat .ring{top:26px;right:26px;width:60px;height:60px;opacity:1}
+.stat .ring circle{stroke-width:10}
+.dash-stats b,.how-n,.stat b{font-variant-numeric:lining-nums}
+.stat b{font-size:clamp(34px,3.6vw,52px)}
