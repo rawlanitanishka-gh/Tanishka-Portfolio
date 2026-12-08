@@ -51,10 +51,9 @@
   </header>
 
   <main>
-    <!-- ============ HERO ============ -->
+    <!-- ============ HERO (3D scene lives in hero3d.js) ============ -->
     <section class="hero" id="top">
-      <div class="beam beam-1" aria-hidden="true"></div>
-      <div class="beam beam-2" aria-hidden="true"></div>
+      <div class="hero-stage" id="hero3d" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow reveal">Portfolio · Mumbai</p>
         <h1 class="reveal split">Hi, I'm <em>Tanishka.</em><br />Nice to meet your tabs.</h1>
@@ -64,58 +63,7 @@
           <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
         </div>
       </div>
-
-      <div class="browser hero-browser reveal" data-tilt>
-        <div class="tabs">
-          <span class="dots"><i></i><i></i><i></i></span>
-          <span class="tab on">tanishka / overview</span>
-          <span class="tab">paid-media</span>
-          <span class="tab">analytics</span>
-          <span class="tab add">+</span>
-        </div>
-        <div class="dash">
-          <div class="dash-profile">
-            <img src="profile.jpg" alt="Tanishka Rawlani" width="96" height="96" />
-            <div>
-              <h3>Welcome in, <span>recruiter</span></h3>
-              <div class="chips"><span class="chip c1">Paid media</span><span class="chip c2">Analytics</span><span class="chip c3">Growth</span></div>
-            </div>
-          </div>
-          <div class="dash-stats">
-            <div><b data-count="750" data-suffix="+">750+</b><small>MQLs</small></div>
-            <div><b data-count="80" data-suffix="%">80%</b><small>Qualified</small></div>
-            <div><b data-count="40" data-prefix="₹30-" data-suffix="Cr">₹30-40Cr</b><small>Pipeline</small></div>
-          </div>
-          <div class="dash-chart">
-            <div class="chart-head"><span>Cool, we got the lead. Now what?</span><span class="seg"><i>7d</i><i class="on">30d</i><i>90d</i></span></div>
-            <svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
-              <defs>
-                <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2f6bff"/></linearGradient>
-                <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f6bff" stop-opacity=".28"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></linearGradient>
-              </defs>
-              <path d="M0 100 C40 90 60 70 100 74 S160 40 200 52 S260 20 300 30 S370 8 400 6 V120 H0Z" fill="url(#fill)"/>
-              <path class="draw" d="M0 100 C40 90 60 70 100 74 S160 40 200 52 S260 20 300 30 S370 8 400 6" fill="none" stroke="url(#lg)" stroke-width="3"/>
-              <path class="draw ghost" d="M0 108 C50 100 80 96 120 98 S190 80 230 84 S300 70 340 66 S380 60 400 58" fill="none" stroke="#9cc3ee" stroke-width="2"/>
-            </svg>
-          </div>
-          <div class="dash-side">
-            <p class="tiny">Currently</p>
-            <p>Strategy Intern at <b>Kwebmaker Digital</b> and co-founder of <b>Lotus Matrix</b></p>
-            <a href="#experience" class="pill-white">View roles</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CLIENT LOGOS (add/remove <img> lines; keep both copies the same) ============ -->
-    <section class="logos" aria-labelledby="logos-h">
-      <p id="logos-h" class="section-kicker reveal">Some names you might recognise</p>
-      <div class="marquee">
-        <div class="marquee-track">
-          <img src="logo-avighna.png" alt="Avighna" /><img src="logo-prestige.png" alt="Prestige Group" /><img src="logo-tata.png" alt="Tata" /><img src="logo-tbz.png" alt="TBZ" /><img src="logo-poonawalla.png" alt="Poonawalla Fincorp" /><img src="logo-trilegal.png" alt="Trilegal" />
-          <img src="logo-avighna.png" alt="" aria-hidden="true" /><img src="logo-prestige.png" alt="" aria-hidden="true" /><img src="logo-tata.png" alt="" aria-hidden="true" /><img src="logo-tbz.png" alt="" aria-hidden="true" /><img src="logo-poonawalla.png" alt="" aria-hidden="true" /><img src="logo-trilegal.png" alt="" aria-hidden="true" />
-        </div>
-      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
     </section>
 
     <!-- ============ ABOUT ============ -->
@@ -131,6 +79,17 @@
           <p>I'm curious about the whole journey: what makes someone stop scrolling, click, convert, and actually become a good lead. So far, I've worked across paid campaigns, lead generation, analytics, tracking, websites and client strategy.</p>
           <p>I'm not here to chase clicks for the sake of a pretty dashboard. I care about qualified leads and a CAC that makes sense.</p>
           <blockquote>"When you choose to believe in yourself, growth becomes unstoppable."</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENT LOGOS (add/remove <img> lines; keep both copies the same) ============ -->
+    <section class="logos" aria-labelledby="logos-h">
+      <p id="logos-h" class="section-kicker reveal">Some names you might recognise</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="logo-avighna.png" alt="Avighna" /><img src="logo-prestige.png" alt="Prestige Group" /><img src="logo-tata.png" alt="Tata" /><img src="logo-tbz.png" alt="TBZ" /><img src="logo-poonawalla.png" alt="Poonawalla Fincorp" /><img src="logo-trilegal.png" alt="Trilegal" />
+          <img src="logo-avighna.png" alt="" aria-hidden="true" /><img src="logo-prestige.png" alt="" aria-hidden="true" /><img src="logo-tata.png" alt="" aria-hidden="true" /><img src="logo-tbz.png" alt="" aria-hidden="true" /><img src="logo-poonawalla.png" alt="" aria-hidden="true" /><img src="logo-trilegal.png" alt="" aria-hidden="true" />
         </div>
       </div>
     </section>
@@ -354,6 +313,8 @@
     <img alt="" />
   </div>
 
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <script type="module" src="hero3d.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
