@@ -101,11 +101,12 @@ document.querySelectorAll('.split').forEach((el) => {
 // Count up
 const countUp = (el) => {
   const end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
-  if (still) { el.textContent = pre + end + suf; return; }
+  if (still) { el.textContent = pre + (el.dataset.format === 'comma' ? end.toLocaleString('en-US') : end) + suf; return; }
   const start = pre ? 30 : 0, t0 = performance.now(), dur = 1800;
   const step = (t) => {
     const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-    el.textContent = pre + Math.round(start + (end - start) * e) + suf;
+    const v = Math.round(start + (end - start) * e);
+    el.textContent = pre + (el.dataset.format === 'comma' ? v.toLocaleString('en-US') : v) + suf;
     if (k < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
