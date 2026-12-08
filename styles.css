@@ -321,6 +321,38 @@ button.browser .tabs{display:flex}
   .cta-img{display:none}
 }
 
+/* polish pass */
+.core-inner{background:radial-gradient(circle at 50% 30%,#2a4fb0,#0c2a63 75%)}
+.core-inner img{width:100px;filter:drop-shadow(0 0 14px rgba(140,150,255,.9))}
+.core-inner small{font-size:10px;margin-top:4px;letter-spacing:.2em}
+.proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;max-width:1040px;margin:56px auto 0;text-align:left}
+.pcard{display:flex;flex-direction:column;padding:0;border-radius:22px;overflow:hidden;background:#fff;border:1px solid #fff;box-shadow:0 30px 70px -36px rgba(18,58,130,.55);cursor:zoom-in;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 40px 80px -30px rgba(47,107,255,.55)}
+.pimg{display:block;height:230px;overflow:hidden;background:#f5f8fd;border-bottom:1px solid var(--line)}
+.pimg img{width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pcard:hover .pimg img{transform:scale(1.06)}
+.pcap{display:grid;gap:2px;padding:18px 22px 22px;font-size:14px;color:var(--muted)}
+.pcap b{font-family:var(--serif);font-weight:500;font-size:21px;color:var(--navy)}
+.cta{padding-bottom:80px}
+.contact-card{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;max-width:980px;margin:56px auto 0;overflow:hidden;text-align:left;padding:0}
+.contact-img img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.contact-body{padding:40px}
+.contact-body h3{font-size:34px}
+.contact-body>p{color:var(--muted);margin:6px 0 22px}
+.contact-body .contact-grid{grid-template-columns:1fr 1fr;max-width:none;margin:0 0 26px}
+.contact-body .btn{margin-top:0}
+.cta-beam{bottom:auto;top:0;height:520px;transform:translateX(-50%) rotate(180deg)}
+@keyframes pulseBeam{50%{opacity:.75}}
+.marquee-track img{filter:none;opacity:.9}
+.marquee-track img:hover{opacity:1}
+.section{padding:96px 24px}
+@media (max-width:960px){
+  .proof-grid{grid-template-columns:1fr}
+  .contact-card{grid-template-columns:1fr}.contact-img img{min-height:0;height:240px}
+  .contact-body{padding:26px}
+}
+@media (max-width:560px){.contact-body .contact-grid{grid-template-columns:1fr}}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal,.split .w{opacity:1;transform:none}.draw{stroke-dashoffset:0}.intro{display:none}.cursor-glow{display:none}

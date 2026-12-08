@@ -7,9 +7,9 @@ Your whole site is three files and one folder:
 | `index.html` | All the words, links and which image goes where |
 | `styles.css` | Colours, fonts, spacing, animations |
 | `script.js` | The moving parts (counters, tabs, click-to-enlarge, particles) |
-| `images/` | Every photo and logo |
+| `.jpg` / `.png` files | Every photo and logo, all sitting next to `index.html` |
 
-You'll only ever need to touch `index.html` and `images/`.
+You'll only ever need to touch `index.html` and the image files.
 
 ## Changing text (no coding needed)
 
@@ -31,9 +31,9 @@ Every section starts with a comment like `<!-- ============ CONTACT ============
 
 ## Images: names and sizes
 
-Keep these exact names when you replace an image, and the site picks it up automatically.
+All images sit in the main folder of the repo, next to `index.html` (no subfolders, so uploading is a simple drag and drop). Keep these exact names when you replace an image, and the site picks it up automatically.
 
-| File in `images/` | Where it appears | Save it at |
+| File name | Where it appears | Save it at |
 |---|---|---|
 | `profile.jpg` | Hero card | 600 x 600 px, square, JPG |
 | `about-camera.jpg` | About section | 800 x 1000 px, portrait, JPG |
@@ -42,14 +42,14 @@ Keep these exact names when you replace an image, and the site picks it up autom
 | `lotus-matrix.png` | Lotus Matrix logo | 400 px wide, PNG with transparent background |
 | `signature.png` | Intro animation and footer | 1400 px wide, PNG with transparent background |
 | `og-image.jpg` | Link preview on LinkedIn and WhatsApp | exactly 1200 x 630 px, JPG |
-| `proof/*.jpg` | Proof screenshots | 900 px wide, JPG |
-| `certs/*.jpg` | Certificates | 800 px wide, JPG |
-| `logos/*.png` | Client logo strip | about 360 x 200 px, PNG, white background |
+| `proof-*.jpg` | Proof screenshots | 900 px wide, JPG |
+| `cert-*.jpg` | Certificates | 800 px wide, JPG |
+| `logo-*.png` | Client logo strip | about 360 x 200 px, PNG, white background |
 
 **Keep every image under 200 KB.** Before uploading, run photos through squoosh.app (free, in your browser) at around 80% quality.
 
-To replace an image on GitHub: open the `images` folder, click **Add file > Upload files**, drag in the new file with the same name, and commit. It overwrites the old one.
+To replace an image on GitHub: open your repo, click **Add file > Upload files**, drag in the new file with the same name, and commit. It overwrites the old one.
 
 ## After you get a custom domain
 
-Search `og:url` and `og:image` near the top of `index.html` and replace `tanishka-portfolio.vercel.app` with your new domain, so link previews keep working.
+Search `og:url` and `og:image` near the top of `index.html` and replace `tanishka-portfolio-gray.vercel.app` with your new domain, so link previews keep working.
