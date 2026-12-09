@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ============ EDIT: page title + description (shows in Google and link previews) ============ -->
+  <title>Tanishka Rawlani | Performance Marketing &amp; Growth Strategy</title>
+  <meta name="description" content="Tanishka Rawlani, Mumbai. Performance marketing, growth strategy and a soft spot for good digital experiences. 750+ MQLs generated across Google, Meta and LinkedIn Ads." />
+
+  <!-- Social share preview (LinkedIn, WhatsApp). og:url and og:image must be full links. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tanishka Rawlani | Portfolio" />
+  <meta property="og:description" content="Performance marketing, growth strategy and a soft spot for good digital experiences." />
+  <meta property="og:url" content="https://tanishka-portfolio-gray.vercel.app/" />
+  <meta property="og:image" content="https://tanishka-portfolio-gray.vercel.app/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#eaf2fc" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%232f6bff'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Georgia' font-size='30' fill='white'>TR</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="intro" id="intro" aria-hidden="true">
+    <img src="signature.png" alt="" class="intro-sig" />
+    <div class="intro-bar"><span></span></div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+  <div class="cursor-glow" id="glow" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="brand">Tanishka<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#toolkit">Toolkit</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#lotus">Freelance</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary btn-sm magnetic">Let's talk</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO (3D scene lives in hero3d.js) ============ -->
+    <section class="hero" id="top">
+      <div class="hero-stage" id="hero3d" aria-hidden="true"></div>
+      <div class="hero-copy"><div class="hero-inner">
+        <p class="eyebrow reveal">Portfolio · Mumbai</p>
+        <h1 class="reveal split">Hi, I'm <em>Tanishka.</em><br />Let's make the numbers <br />make sense.</h1>
+        <p class="lead reveal">Performance marketing, growth strategy and a soft spot for good digital experiences.</p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary magnetic">See my projects</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
+        </div>
+      </div></div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="about glass reveal">
+        <div class="about-photo" data-tilt>
+          <img src="about-photo.jpg" alt="Portrait of Tanishka Rawlani" loading="lazy" />
+          <span class="float-tag t-a">Cool, we got the lead.</span>
+          <span class="float-tag t-b">Now what?</span>
+        </div>
+        <div class="about-copy">
+          <h2>Ads are fun. Knowing what happened <em>after the click?</em> Even better.</h2>
+          <p>I'm curious about the whole journey: what makes someone stop scrolling, click, convert, and actually become a good lead. So far, I've worked across paid campaigns, lead generation, analytics, tracking, websites and client strategy.</p>
+          <p>I'm not here to chase clicks for the sake of a pretty dashboard. I care about qualified leads and a CAC that makes sense.</p>
+          <blockquote>"When you choose to believe in yourself, growth becomes unstoppable."</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENT LOGOS (add/remove <img> lines; keep both copies the same) ============ -->
+    <section class="logos" aria-labelledby="logos-h">
+      <p id="logos-h" class="section-kicker reveal">Some names you might recognise</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="logo-avighna.png" alt="Avighna" /><img src="logo-prestige.png" alt="Prestige Group" /><img src="logo-tata.png" alt="Tata" /><img src="logo-tbz.png" alt="TBZ" /><img src="logo-poonawalla.png" alt="Poonawalla Fincorp" /><img src="logo-trilegal.png" alt="Trilegal" />
+          <img src="logo-avighna.png" alt="" aria-hidden="true" /><img src="logo-prestige.png" alt="" aria-hidden="true" /><img src="logo-tata.png" alt="" aria-hidden="true" /><img src="logo-tbz.png" alt="" aria-hidden="true" /><img src="logo-poonawalla.png" alt="" aria-hidden="true" /><img src="logo-trilegal.png" alt="" aria-hidden="true" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS: three areas + tools ============ -->
+    <section class="section center" id="skills">
+      <h2 class="reveal">Three things I'm good at</h2>
+      <p class="sub reveal">From the first impression to a qualified lead, all joined up.</p>
+      <div class="svc-col svc-grid reveal">
+          <article class="svc"><span class="num">01 · The obvious one</span><h3>Paid media</h3><p>Campaign setup, audience research, targeting, execution, optimisation and lead quality checks.</p><div class="tools"><span>Google Ads</span><span>Meta Ads</span><span>LinkedIn Ads</span></div></article>
+          <article class="svc"><span class="num">02 · The detective work</span><h3>Analytics &amp; tracking</h3><p>Tracking setup, event measurement, traffic and lead analysis, and connecting campaign activity to outcomes.</p><div class="tools"><span>GA4</span><span>Events</span><span>Lead tracking</span><span>Reporting</span></div></article>
+          <article class="svc"><span class="num">03 · The bigger picture</span><h3>Growth &amp; digital</h3><p>The customer journey, landing-page experience, content, conversion points and practical next steps.</p><div class="tools"><span>Funnels</span><span>SEO</span><span>Websites</span><span>Strategy</span></div></article>
+        </div>
+    </section>
+
+    <!-- ============ TOOLKIT (EDIT: add or remove <span> items) ============ -->
+    <section class="section center" id="toolkit">
+      <p class="section-kicker reveal">Toolkit</p>
+      <h2 class="reveal">The tools I <em>work with.</em></h2>
+      <div class="toolbox reveal">
+        <span>Google Ads</span><span>Meta Ads</span><span>LinkedIn Ads</span><span>DV360</span><span>GA4</span><span>Google Tag Manager</span><span>Power BI</span><span>WordPress</span><span>HTML / CSS</span><span>SEO</span><span>Landing pages</span><span>Lead generation</span><span>Strategy</span>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="section" id="numbers">
+      <div class="numbers-head reveal">
+        <h2>Okay, enough about me.<br /><em>Let's talk numbers.</em></h2>
+        <p>Less "trust me". More "here's what I did".</p>
+      </div>
+      <div class="stat-grid">
+        <article class="stat glass reveal" data-tilt>
+          <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="ring-fg" cx="60" cy="60" r="52" style="--p:.85"/></svg>
+          <b data-count="750" data-suffix="+">750+</b><h3>MQLs generated</h3><p>At Autopilot Offices, across Google, Meta and LinkedIn Ads</p>
+        </article>
+        <article class="stat glass stat-hot reveal" data-tilt>
+          <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="ring-fg" cx="60" cy="60" r="52" style="--p:.8"/></svg>
+          <b data-count="80" data-suffix="%">80%</b><h3>Qualification rate</h3><p>Leads that turned out to be the real thing</p>
+        </article>
+        <article class="stat glass reveal" data-tilt>
+          <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="ring-fg" cx="60" cy="60" r="52" style="--p:.7"/></svg>
+          <b data-count="40" data-prefix="₹30-" data-suffix=" Cr">₹30-40 Cr</b><h3>Pipeline value</h3><p>Associated pipeline from those campaigns</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (EDIT: each <article class="project"> is one card) ============ -->
+    <section class="section center" id="projects">
+      <p class="section-kicker reveal">Projects</p>
+      <h2 class="reveal">Okay, enough talk. <em>Here's the proof.</em></h2>
+      <p class="sub reveal">Seven pieces of work, with the numbers behind them. Click a screenshot to see it full size.</p>
+
+      <div class="projects">
+        <article class="project p-wide reveal">
+          <button class="p-visual" data-full="proof-ads-table.jpg" aria-label="Open LinkedIn Ads results">
+            <span class="shot-bar"><i></i><i></i><i></i><em>LinkedIn Campaign Manager</em></span>
+            <img src="proof-ads-table.jpg" alt="LinkedIn Ads lead generation campaign results" loading="lazy" />
+          </button>
+          <div class="p-body">
+            <span class="p-tag">LinkedIn Ads · B2B lead gen</span>
+            <h3>B2B lead generation on LinkedIn</h3>
+            <p>Monitored and optimised B2B lead gen campaigns: audience targeting, ad creatives and bidding, to improve lead quality while keeping acquisition costs efficient. Also ran Google and Meta Ads, using GA4 insights and conversion tracking to decide what to change.</p>
+            <div class="p-stats">
+              <div><b>₹25.41</b><span>Average CPC</span></div>
+              <div><b>0.40%</b><span>CTR</span></div>
+              <div><b>₹2,000-3,000</b><span>CPL by segment</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project p-hot reveal">
+          <button class="p-visual" data-full="proof-meta-ads.jpg" aria-label="Open Meta Ads results">
+            <span class="shot-bar"><i></i><i></i><i></i><em>Meta Ads Manager</em></span>
+            <img src="proof-meta-ads.jpg" alt="Meta Ads Manager campaign results" loading="lazy" />
+          </button>
+          <div class="p-body">
+            <span class="p-tag">Meta Ads</span>
+            <h3>Reach at scale on Meta</h3>
+            <p>Managed campaigns while monitoring performance and optimising audience targeting and ad delivery.</p>
+            <div class="p-stats one"><div><b data-count="717062" data-format="comma">717,062</b><span>Users reached</span></div></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <button class="p-visual" data-full="proof-ga4.jpg" aria-label="Open GA4 report">
+            <span class="shot-bar"><i></i><i></i><i></i><em>GA4</em></span>
+            <img src="proof-ga4.jpg" alt="GA4 report with active users, new users and events" loading="lazy" />
+          </button>
+          <div class="p-body">
+            <span class="p-tag">GA4 · Conversion tracking</span>
+            <h3>Tracking that connects ads to outcomes</h3>
+            <p>Built GA4 tracking with custom events and conversion tracking to optimise campaign performance.</p>
+            <div class="p-stats grid4">
+              <div><b data-count="438">438</b><span>Active users</span></div>
+              <div><b data-count="883">883</b><span>New users</span></div>
+              <div><b>5.3K+</b><span>Events tracked</span></div>
+              <div><b>55s</b><span>Avg. engagement</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="p-visual art seo" aria-hidden="true">
+            <div class="serp">
+              <div class="serp-bar"><i></i>performance marketing agency mumbai</div>
+              <div class="serp-row top"><b>1</b><span><em></em><i></i></span><strong>↑</strong></div>
+              <div class="serp-row"><b>2</b><span><em></em><i></i></span></div>
+              <div class="serp-row"><b>3</b><span><em></em><i></i></span></div>
+            </div>
+          </div>
+          <div class="p-body">
+            <span class="p-tag">SEO</span>
+            <h3>Search engine optimisation</h3>
+            <p>Ran keyword research and SEO audits with tools like Yoast SEO, tracked website performance, and presented SEO concepts such as backlinks and inbound and outbound links.</p>
+            <div class="p-chips"><span>Keyword research</span><span>SEO audits</span><span>Yoast SEO</span><span>Backlinks</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="p-visual art social" aria-hidden="true">
+            <div class="phone">
+              <div class="ph-head"><i></i><span></span></div>
+              <div class="ph-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="like">♥ Engagement up</div>
+          </div>
+          <div class="p-body">
+            <span class="p-tag">Instagram · Real estate</span>
+            <h3>Social media content</h3>
+            <p>Built and ran a content calendar for a real estate brand's Instagram, using performance data to test formats and grow organic engagement. Designed on-brand posts, stories and ad creatives in Canva.</p>
+            <div class="p-chips"><span>Content calendar</span><span>Canva</span><span>Stories &amp; ads</span><span>Organic growth</span></div>
+          </div>
+        </article>
+
+        <article class="project p-half reveal">
+          <a class="p-visual cover" href="masaba-cafe.pdf" target="_blank" rel="noopener" aria-label="Open the Masaba café deck (PDF)">
+            <img src="masaba-cafe-cover.jpg" alt="Cover of the Rangrez by House of Masaba café deck" loading="lazy" />
+            <span class="p-open">View the deck ↗</span>
+          </a>
+          <div class="p-body">
+            <span class="p-tag">Brand extension · Case study</span>
+            <h3>What if Masaba opened her own café?</h3>
+            <p>Rangrez by House of Masaba: a luxury Indian café that takes a fashion house into hospitality. The deck covers brand fit, the challenge of entering the café space, the target market and persona, need and purpose, and a Mumbai launch at Kala Ghoda.</p>
+            <div class="p-chips"><span>Brand extension</span><span>Target market</span><span>Persona</span><span>Go-to-market</span></div>
+            <a class="btn btn-primary btn-sm p-link" href="masaba-cafe.pdf" target="_blank" rel="noopener">Open the full deck (PDF)</a>
+          </div>
+        </article>
+
+        <article class="project p-half reveal">
+          <a class="p-visual art strategy" href="https://drive.google.com/drive/folders/1hEFhhvztVxBij0r0rSZWKp7Ozy5PdMYE?usp=sharing" target="_blank" rel="noopener" aria-label="Open the marketing strategy folder on Google Drive">
+            <div class="board">
+              <div class="board-col"><b>Research</b><i></i><i></i></div>
+              <div class="board-col"><b>Strategy</b><i class="on"></i><i></i><i></i></div>
+              <div class="board-col"><b>Plan</b><i></i><i class="on"></i></div>
+            </div>
+            <span class="p-open">Open in Drive ↗</span>
+          </a>
+          <div class="p-body">
+            <span class="p-tag">Kwebmaker Digital · Strategy</span>
+            <h3>Marketing strategy</h3>
+            <p>The marketing strategies I've worked on at Kwebmaker Digital Agency, from client research and digital strategy to website planning, compiled in one folder.</p>
+            <div class="p-chips"><span>Digital strategy</span><span>Client research</span><span>Website planning</span></div>
+            <a class="btn btn-primary btn-sm p-link" href="https://drive.google.com/drive/folders/1hEFhhvztVxBij0r0rSZWKp7Ozy5PdMYE?usp=sharing" target="_blank" rel="noopener">View the strategies ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE (browser tabs) ============ -->
+    <section class="section" id="experience">
+      <div class="center">
+        <p class="section-kicker reveal">Five experiences, multiple industries, plenty of learning</p>
+        <h2 class="reveal">A few roles, many browser tabs, <em>lots of learning.</em></h2>
+      </div>
+      <div class="browser exp reveal">
+        <div class="tabs" role="tablist" aria-label="Roles">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <button class="tab on" role="tab" aria-selected="true" data-tab="kweb">Kwebmaker Digital</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="newage">New Age AI</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="autopilot">Autopilot Offices</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="spacebar">Space Bar Digital</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="dreamhouse">Dream House</button>
+        </div>
+        <div class="exp-body">
+          <article class="exp-panel on" id="kweb" role="tabpanel">
+            <span class="badge live">Now</span>
+            <h3>Strategy Intern</h3>
+            <p class="org">Kwebmaker Digital Agency · Aug 2026 to present</p>
+            <ul>
+              <li>Contributing to digital strategies, website planning and client research.</li>
+              <li>Working on WordPress updates, HTML/CSS changes and blog publishing.</li>
+              <li>Client exposure: TBZ, Kalpataru, Tata Capital, Poonawalla Fincorp, Trilegal and AddPens.</li>
+            </ul>
+          </article>
+          <article class="exp-panel" id="newage" role="tabpanel">
+            <span class="badge">May to Jul 2026</span>
+            <h3>Growth Intern</h3>
+            <p class="org">New Age AI · May 2026 to Jul 2026</p>
+            <ul><li>Assisted with Google Ads activities and growth marketing execution.</li></ul>
+          </article>
+          <article class="exp-panel" id="autopilot" role="tabpanel">
+            <span class="badge">Jan to May 2026</span>
+            <h3>Performance Marketing Intern</h3>
+            <p class="org">Autopilot Offices · Jan 2026 to May 2026</p>
+            <ul>
+              <li>Worked across Google, Meta and LinkedIn Ads, campaign optimisation and lead generation.</li>
+              <li>Set up GA4 tracking, built Power BI dashboards and explored DV360 retargeting.</li>
+              <li><b>Impact:</b> 750+ MQLs, 80% qualification rate, ₹30-40 Cr associated pipeline.</li>
+            </ul>
+          </article>
+          <article class="exp-panel" id="spacebar" role="tabpanel">
+            <span class="badge">Jul to Aug 2025</span>
+            <h3>Social Media Intern</h3>
+            <p class="org">Space Bar Digital Solutions · Jul 2025 to Aug 2025</p>
+            <ul><li>Worked on WordPress website execution, layouts and social media creatives.</li></ul>
+          </article>
+          <article class="exp-panel" id="dreamhouse" role="tabpanel">
+            <span class="badge">Mar to May 2025</span>
+            <h3>Marketing Intern</h3>
+            <p class="org">Dream House Real Estate · Mar 2025 to May 2025</p>
+            <ul>
+              <li>Supported corporate pitching, business development and property visit coordination.</li>
+              <li>Property exposure: Prestige Nautilus, Lodha Park, World Towers, Rustomjee Crown and Nishika Elysium.</li>
+            </ul>
+          </article>
+          <ol class="track" aria-hidden="true">
+            <li class="done"><span></span>Mar 2025</li>
+            <li class="done"><span></span>Jul 2025</li>
+            <li class="done"><span></span>Jan 2026</li>
+            <li class="done"><span></span>May 2026</li>
+            <li class="now"><span></span>Aug 2026</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section center" id="education">
+      <h2 class="reveal">Yes, I also <em>go to college.</em></h2>
+      <div class="edu-wrap edu-single reveal">
+        <div class="edu-logo" data-tilt>
+          <img src="jai-hind-logo.png" alt="Jai Hind College logo" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+          <span class="edu-logo-fallback">Jai Hind College</span>
+        </div>
+        <article class="edu hot"><i>🎓</i><div><h3>Jai Hind College, Mumbai</h3><p>Bachelor's in Digital Strategy</p><span>2025 to 2027 · Currently pursuing</span></div></article>
+      </div>
+    </section>
+
+    <!-- ============ FREELANCE: LOTUS MATRIX ============ -->
+    <section class="lotus" id="lotus">
+      <div class="lotus-inner">
+        <div class="lotus-copy reveal">
+          <p class="section-kicker light">Freelance</p>
+          <h2>I also do freelancing, by the name <em>Lotus Matrix.</em></h2>
+          <p class="lotus-sub">Where marketing meets engineering. Literally.</p>
+          <p>My partner thinks in code, I think in campaigns and customer journeys. Together we started Lotus Matrix to bring both sides into one room and build digital experiences that actually work for business.</p>
+          <div class="lotus-card">
+            <span class="badge live">In progress</span>
+            <p>We've onboarded our client for an art gallery website, and we're currently working on the site structure, design and development.</p>
+          </div>
+          <a href="#contact" class="btn btn-white">Work with us</a>
+        </div>
+        <div class="lotus-visual reveal">
+          <div class="lotus-logo"><img src="lotus-matrix.png" alt="Lotus Matrix logo" loading="lazy" /></div>
+          <button class="browser mini" data-tilt data-full="art-gallery.jpg" aria-label="Open the art gallery website design">
+            <span class="tabs"><span class="dots"><i></i><i></i><i></i></span><span class="tab on">art-gallery / design</span></span>
+            <img src="art-gallery.jpg" alt="Art gallery website design in progress" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section center" id="certs">
+      <h2 class="reveal">A little proof I do things <em>without a brief.</em></h2>
+      <div class="cert-fan reveal">
+        <button class="cert c1" data-full="cert-google-ads.jpg"><img src="cert-google-ads.jpg" alt="Google Ads Search Professional Certification 2026" loading="lazy" /><span>Google Ads Search certification</span></button>
+        <button class="cert c2" data-full="cert-generative-ai.jpg"><img src="cert-generative-ai.jpg" alt="LinkedIn Learning: What Is Generative AI? certificate" loading="lazy" /><span>What is Generative AI? · LinkedIn Learning</span></button>
+        <button class="cert c3" data-full="cert-delf-a2.jpg"><img src="cert-delf-a2.jpg" alt="DELF A2 French language diploma" loading="lazy" /><span>DELF A2 · French</span></button>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT (EDIT your details here) ============ -->
+    <section class="cta" id="contact">
+      <div class="cta-beam" aria-hidden="true"></div>
+      <p class="section-kicker reveal">Got a good brief? I'm listening.</p>
+      <h2 class="reveal">Let's make something people <em>click on and care about.</em></h2>
+      <div class="contact-card glass reveal">
+        <div class="contact-img"><img src="contact-visual.svg" alt="Illustration of a business card, an email and a meeting invite" loading="lazy" /></div>
+        <div class="contact-body">
+          <h3>Let's connect &amp; collaborate</h3>
+          <div class="contact-grid">
+            <a href="mailto:rawlanitanishka@gmail.com" class="contact-item"><span>Email</span>rawlanitanishka@gmail.com</a>
+            <a href="tel:+917045855994" class="contact-item"><span>Phone</span>+91 70458 55994</a>
+            <a href="https://www.linkedin.com/in/tanishka-rawlani-00712b21b" target="_blank" rel="noopener" class="contact-item"><span>LinkedIn</span>tanishka-rawlani</a>
+            <div class="contact-item"><span>Based in</span>Mumbai, India</div>
+          </div>
+          <a class="btn btn-primary magnetic" href="mailto:rawlanitanishka@gmail.com">Let's connect</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <img src="signature.png" alt="Tanishka Rawlani" class="foot-sig" loading="lazy" />
+    <p class="foot-thanks">Thank you for taking the time to explore this portfolio.</p>
+    <p>© 2026 Tanishka Rawlani</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lb-close" aria-label="Close">×</button>
+    <img alt="" />
+  </div>
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <script type="module" src="hero3d.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
