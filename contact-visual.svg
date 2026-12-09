@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-label="Business card, email and meeting invite illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4fd0"/><stop offset=".55" stop-color="#123a82"/><stop offset="1" stop-color="#0c2a63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".75" cy=".2" r=".6">
+      <stop offset="0" stop-color="#7cc7ff" stop-opacity=".55"/><stop offset="1" stop-color="#7cc7ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8f0fd"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b8dff"/><stop offset="1" stop-color="#2f6bff"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#04112e" flood-opacity=".45"/>
+    </filter>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <rect width="800" height="900" fill="url(#glow)"/>
+  <rect width="800" height="900" fill="url(#dots)"/>
+
+  <!-- Meeting invite (back) -->
+  <g transform="translate(410 120) rotate(8)" filter="url(#sh)">
+    <rect width="300" height="300" rx="28" fill="url(#card)"/>
+    <rect width="300" height="74" rx="28" fill="url(#blue)"/>
+    <rect y="46" width="300" height="28" fill="url(#blue)"/>
+    <text x="28" y="48" font-family="Manrope, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" letter-spacing="2">INVITE</text>
+    <text x="28" y="130" font-family="Georgia, serif" font-size="30" fill="#0c2a63">Let's connect</text>
+    <text x="28" y="164" font-family="Manrope, Arial, sans-serif" font-size="17" fill="#4f6a92">Intro call · 30 min</text>
+    <g font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#2f6bff">
+      <rect x="28" y="196" width="112" height="40" rx="20" fill="#e3eefb"/><text x="58" y="222">Accept</text>
+      <rect x="152" y="196" width="112" height="40" rx="20" fill="none" stroke="#b9d5f3" stroke-width="2"/><text x="182" y="222" fill="#4f6a92">Later</text>
+    </g>
+  </g>
+
+  <!-- Envelope -->
+  <g transform="translate(80 470) rotate(-7)" filter="url(#sh)">
+    <rect width="330" height="220" rx="24" fill="url(#card)"/>
+    <path d="M14 26 L165 130 L316 26" fill="none" stroke="#b9d5f3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="282" cy="186" r="30" fill="url(#blue)"/>
+    <text x="282" y="196" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">@</text>
+  </g>
+
+  <!-- Business card (front) -->
+  <g transform="translate(150 290) rotate(-3)" filter="url(#sh)">
+    <rect width="440" height="250" rx="22" fill="url(#card)"/>
+    <rect x="0" y="0" width="12" height="250" rx="6" fill="url(#blue)"/>
+    <text x="44" y="78" font-family="Georgia, serif" font-size="36" fill="#0c2a63">Tanishka Rawlani</text>
+    <text x="44" y="112" font-family="Manrope, Arial, sans-serif" font-size="17" fill="#2f6bff" font-weight="700" letter-spacing="1.5">PERFORMANCE MARKETING</text>
+    <text x="44" y="136" font-family="Manrope, Arial, sans-serif" font-size="17" fill="#2f6bff" font-weight="700" letter-spacing="1.5">&amp; GROWTH STRATEGY</text>
+    <line x1="44" y1="164" x2="396" y2="164" stroke="#dbe8fb" stroke-width="2"/>
+    <text x="44" y="198" font-family="Manrope, Arial, sans-serif" font-size="17" fill="#4f6a92">rawlanitanishka@gmail.com</text>
+    <text x="44" y="224" font-family="Manrope, Arial, sans-serif" font-size="17" fill="#4f6a92">Mumbai, India</text>
+    <circle cx="380" cy="64" r="26" fill="#e3eefb"/>
+    <text x="380" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#2f6bff">TR</text>
+  </g>
+
+  <!-- Small accents -->
+  <circle cx="660" cy="720" r="46" fill="url(#blue)" filter="url(#sh)"/>
+  <path d="M641 721 l13 13 l25 -27" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="150" r="10" fill="#7cc7ff" opacity=".7"/>
+  <circle cx="700" cy="520" r="7" fill="#ffffff" opacity=".6"/>
+</svg>

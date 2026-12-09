@@ -36,7 +36,9 @@ All images sit in the main folder of the repo, next to `index.html` (no subfolde
 | File name | Where it appears | Save it at |
 |---|---|---|
 | `profile.jpg` | Hero card | 600 x 600 px, square, JPG |
-| `about-camera.jpg` | About section | 800 x 1000 px, portrait, JPG |
+| `about-photo.jpg` | About section | 900 px wide, portrait, JPG |
+| `jai-hind-logo.png` | Education section | about 300 px tall, PNG |
+| `contact-visual.svg` | Contact section | illustration, edit in any text editor |
 | `graduation.jpg` | Education section | 1000 x 750 px, JPG |
 | `art-gallery.jpg` | Lotus Matrix | 1000 px wide, JPG |
 | `lotus-matrix.png` | Lotus Matrix logo | 400 px wide, PNG with transparent background |
