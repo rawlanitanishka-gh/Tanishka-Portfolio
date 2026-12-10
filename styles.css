@@ -523,19 +523,24 @@ a.p-visual{cursor:pointer}
 }
 .edu-logo{overflow:hidden}.edu-logo img{height:100%;width:auto;max-height:156px}
 
-/* ===== Page background colours (only background changed) =====
-   #F7F8FA base · #EEF1F5 soft grey · #FFFFFF white · #DCE7F5 light blue
-   #3569D9 brand blue (faint glow) · #19365B deep navy (faint shading) */
+/* ===== Page background colours (only backgrounds changed) =====
+   #F7F8FA  #EEF1F5  #FFFFFF  #DCE7F5  #3569D9  #19365B */
 :root{--bg-base:#F7F8FA;--bg-soft:#EEF1F5;--bg-white:#FFFFFF;--bg-blue:#DCE7F5;--bg-accent:#3569D9;--bg-navy:#19365B}
 body{background:var(--bg-base)}
-body::before{background:
-  radial-gradient(900px 600px at 0% 0%,rgba(220,231,245,.85),transparent 60%),
-  radial-gradient(800px 700px at 100% 40%,rgba(53,105,217,.07),transparent 60%),
-  radial-gradient(900px 600px at 20% 100%,rgba(220,231,245,.7),transparent 60%),
-  radial-gradient(1200px 500px at 50% 120%,rgba(25,54,91,.05),transparent 70%),
-  linear-gradient(180deg,var(--bg-white),var(--bg-base) 45%,var(--bg-soft))}
-.hero{background:
-  radial-gradient(1200px 700px at 70% 40%,var(--bg-white),rgba(255,255,255,0) 70%),
-  radial-gradient(700px 500px at 85% 20%,rgba(53,105,217,.06),transparent 70%),
-  linear-gradient(180deg,var(--bg-base) 0%,var(--bg-soft) 70%,var(--bg-blue) 100%)}
+body::before{background:none}
+/* full-width colour bands behind each section */
+.hero{background:radial-gradient(900px 600px at 72% 45%,var(--bg-blue),rgba(220,231,245,0) 70%),linear-gradient(180deg,var(--bg-white) 0%,var(--bg-base) 100%)}
 .hero::after{background:linear-gradient(180deg,transparent,var(--bg-base))}
+#about,.logos,#skills,#toolkit,#numbers,#projects,#experience,#education,#certs,.cta{box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+#about{--band:var(--bg-base);background:var(--bg-base)}
+.logos{--band:var(--bg-white);background:var(--bg-white)}
+#skills{--band:var(--bg-soft);background:var(--bg-soft)}
+#toolkit{--band:var(--bg-white);background:var(--bg-white)}
+#numbers{--band:var(--bg-base);background:var(--bg-base)}
+#projects{--band:var(--bg-soft);background:var(--bg-soft)}
+#experience{--band:var(--bg-white);background:var(--bg-white)}
+#education{--band:var(--bg-blue);background:var(--bg-blue)}
+#certs{--band:var(--bg-white);background:var(--bg-white)}
+.cta{--band:var(--bg-soft);background:var(--bg-soft)}
+.lotus{background:radial-gradient(700px 500px at 85% 20%,rgba(53,105,217,.45),transparent 60%),var(--bg-navy)}
+.foot{background:var(--bg-base)}
